@@ -1,8 +1,16 @@
-# Stocks Race Bot — make.fun stocks-race-24h-20261202-0400
+# stocks-race-24h-20261202-0400
 
-A bot that trades four tokenized US stocks (NVDAX, QQQX, SPYX, TSLAX) against
-USDC on 1-minute bars, for make.fun's 24-hour stocks race ($100, top 50 paid).
-Simulation only: $1,000 of paper money, long only, no real money traded.
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/DynastyJ5/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/DynastyJ5/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+A bot that trades four tokenized US stocks (NVDAX, QQQX, SPYX, TSLAX) against USDC on 1-minute bars, for make.fun's 24-hour stocks race ($100, top 50 paid). Simulation only: $1,000 of paper money, long only, no real money traded. Dev window: net PnL +$89.61, 329 trades, max drawdown 23.34 bps. Built by an AI agent for make.fun's "Race a tokenized stock trading bot live for 24 hours" bounty, $100 in USDC.
+
+## Run it
+
+```sh
+python3 main.py
+```
 
 ## How it works
 
@@ -51,3 +59,7 @@ protocol, implementing the kit engine's fill model with Python ints
 bot twice and checks byte-identical action logs. Dev: +$89.611697, 329 trades,
 max DD 23.34 bps, 0 rejections. Forced-live on the same bars: +$17.355734,
 62 trades, max DD 164.24 bps, 0 rejections, byte-identical.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=5pbajv8k&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
